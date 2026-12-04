@@ -59,7 +59,7 @@ class _LoginScreenState extends State<LoginScreen> {
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(20),
           child: Container(
-            constraints: const BoxConstraints(maxWidth: 420),
+            constraints: const BoxConstraints(maxWidth: double.infinity),
             padding: const EdgeInsets.all(28),
             decoration: BoxDecoration(
               color: AppColors.cardWhite,

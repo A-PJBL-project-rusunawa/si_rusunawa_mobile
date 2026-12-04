@@ -54,7 +54,7 @@ class _RoomListScreenState extends State<RoomListScreen> {
       ),
       body: Center(
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 800),
+          constraints: const BoxConstraints(maxWidth: double.infinity),
           child: _buildBody(vm),
         ),
       ),

@@ -88,7 +88,7 @@ class _ResidentsScreenState extends State<ResidentsScreen> {
       ),
       body: Center(
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 460),
+          constraints: const BoxConstraints(maxWidth: double.infinity),
           child: _loading
               ? const Center(child: CircularProgressIndicator(color: AppColors.primaryNavy))
               : RefreshIndicator(

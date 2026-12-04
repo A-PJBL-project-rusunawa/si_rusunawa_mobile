@@ -112,7 +112,7 @@ class _BookingDetailScreenState extends State<BookingDetailScreen> {
         ),
         body: Center(
           child: Container(
-            constraints: const BoxConstraints(maxWidth: 460),
+            constraints: const BoxConstraints(maxWidth: double.infinity),
             child: ListView(
               padding: const EdgeInsets.all(20),
               children: [

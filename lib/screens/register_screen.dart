@@ -78,7 +78,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
       ),
       body: Center(
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 440),
+          constraints: const BoxConstraints(maxWidth: double.infinity),
           padding: const EdgeInsets.all(20),
           child: ListView(
             children: [

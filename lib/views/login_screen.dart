@@ -47,7 +47,7 @@ class _LoginScreenState extends State<LoginScreen> {
       backgroundColor: Colors.grey[100],
       body: Center(
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 420),
+          constraints: const BoxConstraints(maxWidth: double.infinity),
           padding: const EdgeInsets.all(24),
           child: Card(
             elevation: 3,

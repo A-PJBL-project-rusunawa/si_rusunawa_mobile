@@ -100,7 +100,7 @@ class _PaymentScreenState extends State<PaymentScreen> {
       final XFile? picked = await _picker.pickImage(
         source: ImageSource.gallery,
         imageQuality: 80,
-        maxWidth: 1280,
+        maxWidth: double.infinity,
       );
       if (picked == null) return;
 
@@ -218,7 +218,7 @@ class _PaymentScreenState extends State<PaymentScreen> {
       ),
       body: Center(
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 460),
+          constraints: const BoxConstraints(maxWidth: double.infinity),
           child: ListView(
             padding: const EdgeInsets.all(20),
             children: [

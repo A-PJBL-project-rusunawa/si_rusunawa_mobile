@@ -71,7 +71,7 @@ class _BookingScreenState extends State<BookingScreen> {
       ),
       body: Center(
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 500),
+          constraints: const BoxConstraints(maxWidth: double.infinity),
           padding: const EdgeInsets.all(20),
           child: Card(
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),

@@ -117,7 +117,7 @@ class _MainShellState extends State<MainShell> {
       final XFile? picked = await _picker.pickImage(
         source: ImageSource.gallery,
         imageQuality: 80,
-        maxWidth: 1280,
+        maxWidth: double.infinity,
       );
       if (picked == null) return null;
       final bytes = await picked.readAsBytes();
@@ -397,7 +397,7 @@ class _MainShellState extends State<MainShell> {
       body: SafeArea(
         child: Center(
           child: Container(
-            constraints: const BoxConstraints(maxWidth: 460),
+            constraints: const BoxConstraints(maxWidth: double.infinity),
             child: _loading
                 ? const Center(child: CircularProgressIndicator(color: AppColors.primaryNavy))
                 : IndexedStack(
@@ -415,7 +415,7 @@ class _MainShellState extends State<MainShell> {
       bottomNavigationBar: Center(
         heightFactor: 1,
         child: Container(
-          constraints: const BoxConstraints(maxWidth: 460),
+          constraints: const BoxConstraints(maxWidth: double.infinity),
           decoration: const BoxDecoration(
             color: AppColors.cardWhite,
             border: Border(top: BorderSide(color: AppColors.borderLight)),
